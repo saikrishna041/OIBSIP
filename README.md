@@ -10,7 +10,7 @@ Pandas,
 NumP,
 Jupyter Notebook
 
-# Key Activities
+### Key Activities
 1.Load the dataset and generate a data quality report.
 2.Identify and handle missing values.
 3.Detect and remove duplicate records.
