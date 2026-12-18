@@ -5,9 +5,9 @@ Oasis Infobyte Internship Projects
 Demonstrate data cleaning skills by transforming a messy dataset into a clean, structured, and analysis-ready dataset. Document the cleaning process and decisions.
 
 # Tech Stack
-Python
-Pandas
-NumP
+Python,
+Pandas,
+NumP,
 Jupyter Notebook
 
 # Key Activities
