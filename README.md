@@ -7,7 +7,7 @@ Demonstrate data cleaning skills by transforming a messy dataset into a clean, s
 # Tech Stack
 Python,
 Pandas,
-NumP,
+NumPy,
 Jupyter Notebook
 
 # Key Activities
