@@ -1,0 +1,526 @@
+CustomerID,Name,Gender,Age,City,Join_Date,Purchase_Amount,Rating
+C1027,Customer_28,F,36.0, Pune ,13/01/2023,3299.47,1.0
+C1436,Customer_437,Female,39.0,Hyderabad,2022-03-12,1941.06,3.0
+C1271,Customer_272,Male,36.0,,17-Feb-2022,2330.61,1.0
+C1180,Customer_181,F,27.0, Bengaluru ,2022-01-24,3508.75,3.0
+C1299,Customer_300,MALE,18.0,hyderabad,2022-12-22,3285.18,1.0
+C1239,Customer_240,Female,37.0, Delhi ,15/11/2022,2489.27,
+C1479,Customer_480,Male,34.0,BENGALURU,2022-02-09,3012.79,3.0
+C1081,Customer_82,MALE,47.0,Hyderabad,04/07/2023,2952.37,4.0
+C1247,Customer_248,M,,Kolkata,2023-01-10,,1.0
+C1136,Customer_137,,15.0,Pune,2023-07-18,3267.67,5.0
+C1016,Customer_17,female,,Pune,2022-12-21,,
+C1270,Customer_271,M,,bengaluru,2023-04-05,2764.23,
+C1010,Customer_11,FEMALE,150.0,CHENNAI,22/11/2022,2075.22,3.0
+C1310,Customer_311,FEMALE,41.0,chennai,05-Oct-2023,2416.03,2.0
+C1391,Customer_392,Male,31.0, Pune ,11-Oct-2022,2653.94,5.0
+C1166,Customer_167,,43.0, Mumbai ,2022-07-31,1372.14,4.0
+C1057,Customer_58,Male,17.0,Bengaluru,11/08/2022,,4.0
+C1037,Customer_38,Female,47.0,Bengaluru,24-Apr-2022,3729.57,5.0
+C1061,Customer_62,Female,44.0,Delhi,27/04/2022,2706.11,1.0
+C1168,Customer_169,male,22.0, Delhi ,2023-09-22,2240.81,4.0
+C1189,Customer_190,Male,25.0,Pune,2022-03-04,2812.42,2.0
+C1419,Customer_420,female,18.0,Pune,2022-07-13,2929.04,5.0
+C1441,Customer_442,male,48.0,Kolkata,16/10/2022,2318.06,2.0
+C1073,Customer_74,Male,43.0, Mumbai ,2022-07-02,1702.87,4.0
+C1230,Customer_231,MALE,31.0, Delhi ,25/09/2022,2867.76,1.0
+C1241,Customer_242,Female,36.0,pune,10-Dec-2023,,4.0
+C1386,Customer_387,Male,49.0,Mumbai,2023-11-11,1891.85,4.0
+C1014,Customer_15,Female,,Pune,24/10/2023,Rs.1053.84,
+C1102,Customer_103,Female,39.0,Hyderabad,2022-11-23,3987.6,4.0
+C1186,Customer_187,MALE,52.0,Chennai,18-Sep-2022,2522.42,4.0
+C1080,Customer_81,F,33.0,pune,09-Jun-2023,2823.16,1.0
+C1164,Customer_165,Male,32.0, Pune ,01/05/2022,2354.0,2.0
+C1261,Customer_262,,28.0,Mumbai,2024-03-02,2217.11,3.0
+C1388,Customer_389,Female,11.0,Hyderabad,30-Apr-2022,2537.25,3.0
+C1201,Customer_202,Female,39.0,Hyderabad,11/04/2022,2689.56,2.0
+C1381,Customer_382,Female,38.0,Chennai,14/01/2024,1957.54,4.0
+C1453,Customer_454,MALE,27.0, Hyderabad ,2022-07-04,2069.35,5.0
+C1402,Customer_403,male,37.0,Delhi,23/06/2023,3367.61,3.0
+C1301,Customer_302,Female,37.0,Kolkata,27-Oct-2023,4107.0,2.0
+C1471,Customer_472,Female,25.0,Pune,10-Nov-2023,2689.46,2.0
+C1126,Customer_127,M,27.0,CHENNAI,22-Apr-2024,Rs.2296.83,3.0
+C1189,Customer_190,Male,25.0,Pune,2022-03-04,2812.42,2.0
+C1137,Customer_138,Male,51.0,Chennai,15/02/2023,1288.2,1.0
+C1417,Customer_418,Male,47.0,Mumbai,2022-02-23,2094.72,4.0
+C1124,Customer_125,female,50.0, Kolkata ,12-Oct-2022,2094.32,2.0
+C1490,Customer_491,Female,36.0, Hyderabad ,2024-04-12,Rs.4038.36,4.0
+C1321,Customer_322,,36.0,Delhi,18-Apr-2022,1399.27,3.0
+C1103,Customer_104,Male,51.0,Delhi,04/02/2023,2874.84,3.0
+C1251,Customer_252,Male,32.0,Mumbai,05/11/2023,3122.09,1.0
+C1112,Customer_113,F,43.0,MUMBAI,2023-09-27,4347.88,3.0
+C1438,Customer_439,Male,33.0,Bengaluru,10-Aug-2023,1221.56,4.0
+C1482,Customer_483,Male,,Hyderabad,26-Feb-2022,2601.28,3.0
+C1326,Customer_327,Male,28.0,HYDERABAD,27/05/2022,2383.35,1.0
+C1395,Customer_396,Female,33.0,Chennai,01-Sep-2023,2800.05,
+C1364,Customer_365,male,40.0,Delhi,2022-11-30,2690.88,1.0
+C1498,Customer_499,FEMALE,13.0,,18/09/2022,2475.33,2.0
+C1397,Customer_398,Male,41.0,mumbai,2022-03-01,1524.1,1.0
+C1233,Customer_234,Female,41.0,Hyderabad,18-Jan-2023,1470.89,
+C1210,Customer_211,Male,38.0,Bengaluru,2022-08-08,3650.96,3.0
+C1304,Customer_305,female,,Delhi,22-Oct-2022,1150.12,2.0
+C1161,Customer_162,female,43.0,mumbai,2022-10-30,,2.0
+C1129,Customer_130,FEMALE,35.0, Chennai ,02-Nov-2023,1113.43,1.0
+C1485,Customer_486,Male,38.0, Pune ,03-May-2024,2985.03,4.0
+C1470,Customer_471,female,,mumbai,2024-05-16,639.7,3.0
+C1366,Customer_367,Male,39.0,hyderabad,22-Feb-2023,1645.92,1.0
+C1111,Customer_112,F,29.0,Bengaluru,2023-05-06,1674.08,5.0
+C1087,Customer_88,male,23.0,HYDERABAD,16/10/2022,Rs.1891.59,4.0
+C1370,Customer_371,Male,37.0, Hyderabad ,2024-04-17,1362.59,3.0
+C1338,Customer_339,male,39.0,Delhi,11-Jun-2022,2324.05,3.0
+C1153,Customer_154,MALE,42.0,Bengaluru,05-Jan-2024,3499.01,3.0
+C1358,Customer_359,Male,17.0,Chennai,06-Jan-2022,1372.02,2.0
+C1495,Customer_496,male,43.0,hyderabad,25-Mar-2023,Rs.2558.62,2.0
+C1269,Customer_270,Female,19.0,Bengaluru,02-Mar-2022,3560.12,1.0
+C1343,Customer_344,Female,42.0,Mumbai,2024-02-27,2523.54,5.0
+C1260,Customer_261,FEMALE,44.0,chennai,2023-05-28,1642.64,4.0
+C1170,Customer_171,Male,12.0,PUNE,29-Jun-2023,2106.68,4.0
+C1040,Customer_41,Male,18.0,Chennai,2022-10-20,2798.44,5.0
+C1051,Customer_52,Male,50.0, Hyderabad ,2022-06-28,2548.37,4.0
+C1393,Customer_394,FEMALE,32.0,mumbai,23-May-2023,624.56,4.0
+C1101,Customer_102,Male,36.0,Bengaluru,04/07/2023,2829.58,3.0
+C1043,Customer_44,Male,, Delhi ,13/08/2023,2020.2,2.0
+C1058,Customer_59,female,38.0,Delhi,01-Apr-2024,2148.76,3.0
+C1304,Customer_305,female,,Delhi,22-Oct-2022,1150.12,2.0
+C1121,Customer_122,FEMALE,45.0,CHENNAI,2024-04-01,4030.36,1.0
+C1407,Customer_408,Male,37.0, Delhi ,04/06/2022,1323.11,2.0
+C1446,Customer_447,M,50.0,Mumbai,2023-04-18,2275.52,4.0
+C1066,Customer_67,female,,mumbai,10/09/2022,,3.0
+C1433,Customer_434,,43.0, Hyderabad ,16-Jan-2023,2679.17,2.0
+C1473,Customer_474,Male,33.0,,2024-01-08,2137.25,1.0
+C1248,Customer_249,FEMALE,42.0,BENGALURU,22/12/2022,2950.65,
+C1134,Customer_135,Female,58.0,MUMBAI,05/04/2022,3562.9,1.0
+C1190,Customer_191,Female,40.0,Bengaluru,24-Apr-2024,3620.95,5.0
+C1493,Customer_494,Female,38.0,Kolkata,30/05/2024,1747.58,
+C1342,Customer_343,Female,24.0, Bengaluru ,15/06/2022,1490.09,4.0
+C1015,Customer_16,F,,Kolkata,2023-10-27,Rs.2362.75,
+C1127,Customer_128,F,37.0,kolkata,30-May-2024,2197.75,4.0
+C1384,Customer_385,male,30.0,delhi,22-May-2022,1078.41,3.0
+C1204,Customer_205,Male,20.0,Pune,03/06/2023,135.5,4.0
+C1403,Customer_404,F,32.0,hyderabad,2024-03-16,1087.82,5.0
+C1067,Customer_68,Male,41.0,Hyderabad,2022-09-13,2542.79,1.0
+C1107,Customer_108,FEMALE,19.0,kolkata,2024-02-08,1861.69,3.0
+C1157,Customer_158,Female,40.0,Pune,31/05/2022,Rs.1962.47,5.0
+C1202,Customer_203,Male,48.0,,2023-10-02,2433.24,1.0
+C1155,Customer_156,FEMALE,43.0, Mumbai ,14-Feb-2024,2769.12,4.0
+C1359,Customer_360,F,,Chennai,25/05/2023,2360.93,5.0
+C1211,Customer_212,Female,,,27-Mar-2023,2384.78,4.0
+C1489,Customer_490,F,39.0,mumbai,27-Dec-2023,1969.84,4.0
+C1116,Customer_117,M,38.0,Kolkata,02-Jan-2024,2412.68,3.0
+C1377,Customer_378,FEMALE,29.0, Chennai ,2023-01-12,,4.0
+C1185,Customer_186,Male,43.0,Chennai,2024-04-19,3276.91,3.0
+C1254,Customer_255,Female,44.0,Pune,31-May-2022,1401.6,1.0
+C1288,Customer_289,Female,51.0,Delhi,2022-02-28,300.26,5.0
+C1132,Customer_133,Male,43.0,Kolkata,2022-07-29,2801.56,5.0
+C1360,Customer_361,FEMALE,29.0,Kolkata,2023-11-03,1916.34,1.0
+C1333,Customer_334,Female,37.0,Hyderabad,10/06/2024,1569.22,3.0
+C1130,Customer_131,Female,,Mumbai,2024-06-16,3189.6,2.0
+C1244,Customer_245,female,33.0,Mumbai,2024-03-26,1334.29,4.0
+C1487,Customer_488,Female,24.0,delhi,2023-06-04,3337.85,2.0
+C1426,Customer_427,female,40.0,Kolkata,25-Jan-2022,2602.9,3.0
+C1466,Customer_467,Male,41.0,Kolkata,2023-01-02,2662.91,1.0
+C1209,Customer_210,FEMALE,34.0,Pune,12/05/2023,1387.45,3.0
+C1218,Customer_219,Male,35.0,Delhi,22/01/2022,2907.92,3.0
+C1262,Customer_263,Male,20.0, Hyderabad ,04-Apr-2024,1616.81,2.0
+C1227,Customer_228,female,46.0,Mumbai,28/05/2024,3270.37,3.0
+C1486,Customer_487,Male,43.0,CHENNAI,2022-03-19,1429.29,2.0
+C1175,Customer_176,MALE,46.0,Delhi,17/06/2024,2492.96,3.0
+C1409,Customer_410,,53.0,Bengaluru,12/03/2024,568.71,5.0
+C1431,Customer_432,Female,28.0,Delhi,06/07/2022,3453.11,4.0
+C1083,Customer_84,Female,53.0,Pune,2022-08-18,2337.65,3.0
+C1118,Customer_119,Male,,Bengaluru,30/12/2023,2949.82,1.0
+C1357,Customer_358,Female,37.0,Delhi,24-Oct-2023,1390.85,5.0
+C1481,Customer_482,FEMALE,12.0,Bengaluru,2022-12-28,1689.85,2.0
+C1449,Customer_450,Male,38.0,CHENNAI,27-Aug-2022,2069.75,
+C1067,Customer_68,Male,41.0,Hyderabad,2022-09-13,2542.79,1.0
+C1144,Customer_145,Female,27.0,delhi,02/10/2022,2641.81,2.0
+C1340,Customer_341,Female,23.0,Mumbai,2024-04-06,2489.65,3.0
+C1059,Customer_60,Female,52.0,Kolkata,25/08/2023,2184.34,4.0
+C1266,Customer_267,male,39.0,hyderabad,05/10/2022,1554.82,
+C1105,Customer_106,F,29.0,Bengaluru,22/04/2024,4668.6,5.0
+C1197,Customer_198,,28.0,Mumbai,2024-03-07,2283.26,5.0
+C1055,Customer_56,Male,38.0,KOLKATA,14-Feb-2024,4102.81,4.0
+C1499,Customer_500,Male,45.0,Pune,23-May-2024,2328.5,2.0
+C1290,Customer_291,Female,26.0,Bengaluru,30/08/2022,2349.29,3.0
+C1056,Customer_57,female,31.0,Kolkata,08/11/2023,3159.36,4.0
+C1399,Customer_400,M,20.0,Mumbai,01-Jan-2022,2616.75,2.0
+C1442,Customer_443,male,30.0,Bengaluru,2022-11-06,,3.0
+C1088,Customer_89,Female,30.0,Bengaluru,2023-10-09,,4.0
+C1294,Customer_295,Female,41.0,Pune,14/02/2023,2363.69,4.0
+C1024,Customer_25,FEMALE,45.0,Pune,2023-10-15,2469.17,4.0
+C1114,Customer_115,FEMALE,37.0,kolkata,2023-02-03,1914.17,3.0
+C1139,Customer_140,Male,36.0,HYDERABAD,2022-08-05,2823.88,
+C1437,Customer_438,,39.0,Kolkata,2022-05-02,,3.0
+C1031,Customer_32,,34.0,Kolkata,05-Nov-2022,2460.35,2.0
+C1376,Customer_377,F,37.0,Chennai,17-Sep-2022,2192.96,4.0
+C1159,Customer_160,Female,33.0,mumbai,07-Jan-2022,Rs.2065.95,5.0
+C1177,Customer_178,Male,34.0,CHENNAI,23/06/2022,,4.0
+C1194,Customer_195,Female,29.0,Chennai,13-Aug-2022,3236.92,3.0
+C1272,Customer_273,Male,34.0,pune,24-Jul-2022,Rs.2898.98,3.0
+C1237,Customer_238,Male,35.0,Bengaluru,29-Aug-2023,2587.59,2.0
+C1317,Customer_318,Female,23.0,Kolkata,2022-07-07,1246.35,
+C1435,Customer_436,male,59.0, Delhi ,2022-06-08,2725.56,1.0
+C1491,Customer_492,Female,40.0,Bengaluru,03/06/2022,3401.88,1.0
+C1203,Customer_204,female,, Pune ,2024-01-20,2148.01,2.0
+C1128,Customer_129,female,43.0,Kolkata,19/01/2022,3233.05,4.0
+C1097,Customer_98,Female,47.0, Mumbai ,27-Dec-2022,997.61,
+C1123,Customer_124,Male,34.0,DELHI,11/04/2024,2199.03,
+C1065,Customer_66,MALE,32.0, Bengaluru ,2022-05-05,1574.03,
+C1369,Customer_370,FEMALE,25.0,Pune,14/02/2022,3511.63,4.0
+C1302,Customer_303,male,,KOLKATA,13-Jun-2023,1732.46,3.0
+C1281,Customer_282,Male,48.0,pune,2023-08-11,1154.14,4.0
+C1098,Customer_99,Female,41.0,Kolkata,2023-09-23,1640.19,1.0
+C1356,Customer_357,Male,43.0,Kolkata,15/08/2022,2135.58,1.0
+C1196,Customer_197,Male,24.0,Hyderabad,2023-03-05,3096.4,
+C1323,Customer_324,Female,44.0,Delhi,19-Mar-2022,,
+C1330,Customer_331,Female,34.0,bengaluru,25/02/2022,1582.53,
+C1243,Customer_244,FEMALE,, Mumbai ,19-Jan-2024,4176.8,2.0
+C1273,Customer_274,F,43.0,HYDERABAD,2022-01-01,814.25,5.0
+C1146,Customer_147,Male,40.0,Pune,2023-02-20,Rs.3678.89,2.0
+C1411,Customer_412,male,52.0,Chennai,2023-02-27,1306.32,
+C1389,Customer_390,Male,51.0,,2023-04-15,,2.0
+C1353,Customer_354,male,22.0,Kolkata,14-Aug-2023,624.53,4.0
+C1443,Customer_444,Male,31.0,Kolkata,21-Nov-2022,3290.83,2.0
+C1268,Customer_269,Female,40.0,MUMBAI,10-Sep-2022,2000.32,1.0
+C1312,Customer_313,male,,Hyderabad,06-Oct-2022,Rs.2310.67,4.0
+C1497,Customer_498,male,19.0,Chennai,21-Mar-2023,2427.3,3.0
+C1108,Customer_109,Male,50.0,Mumbai,2022-10-23,2842.24,3.0
+C1298,Customer_299,Male,27.0,,17/01/2023,2747.51,4.0
+C1003,Customer_4,male,56.0,bengaluru,11-Jun-2024,Rs.2521.27,3.0
+C1313,Customer_314,Male,34.0,Kolkata,28/11/2022,Rs.1075.41,4.0
+C1320,Customer_321,MALE,38.0,Kolkata,15-May-2024,2207.62,5.0
+C1082,Customer_83,Male,,chennai,02/11/2023,3968.98,5.0
+C1279,Customer_280,Male,25.0,Kolkata,01-Feb-2022,3216.48,2.0
+C1053,Customer_54,,33.0, Mumbai ,02/12/2023,1438.88,1.0
+C1280,Customer_281,Male,26.0,Delhi,2022-11-01,902.03,5.0
+C1084,Customer_85,Female,42.0, Bengaluru ,2022-10-04,2800.84,3.0
+C1476,Customer_477,FEMALE,42.0,Kolkata,09-May-2022,2368.84,4.0
+C1179,Customer_180,female,36.0,Kolkata,19/05/2022,1245.66,5.0
+C1138,Customer_139,MALE,30.0,Pune,22-Sep-2023,3163.3,3.0
+C1293,Customer_294,MALE,19.0, Hyderabad ,01-May-2023,3458.82,3.0
+C1469,Customer_470,Female,35.0,Delhi,2024-02-07,2613.14,1.0
+C1240,Customer_241,M,49.0,Hyderabad,2022-10-19,691.67,2.0
+C1074,Customer_75,F,32.0,Kolkata,2024-05-14,3486.32,
+C1090,Customer_91,Male,41.0,Hyderabad,13/04/2023,180000,5.0
+C1448,Customer_449,Female,31.0,Chennai,2022-11-05,1679.67,2.0
+C1452,Customer_453,Male,12.0,kolkata,12/01/2023,Rs.3012.17,5.0
+C1349,Customer_350,Male,23.0,Mumbai,23-Jun-2022,2940.16,5.0
+C1023,Customer_24,Female,40.0,Chennai,2023-04-04,3119.6,4.0
+C1140,Customer_141,FEMALE,48.0, Hyderabad ,2023-06-30,1215.78,1.0
+C1154,Customer_155,M,36.0,CHENNAI,19-Sep-2022,1630.75,1.0
+C1305,Customer_306,Male,37.0,Chennai,2023-11-09,1755.79,1.0
+C1191,Customer_192,FEMALE,34.0, Pune ,2022-05-05,2645.05,3.0
+C1429,Customer_430,Female,43.0,Pune,31-Mar-2022,,1.0
+C1018,Customer_19,FEMALE,,Delhi,2024-03-15,Rs.3713.43,4.0
+C1322,Customer_323,Female,27.0,KOLKATA,2023-11-15,1997.3,4.0
+C1050,Customer_51,FEMALE,37.0,delhi,26/12/2023,3136.67,1.0
+C1038,Customer_39,Male,38.0,delhi,2024-01-15,3659.48,1.0
+C1193,Customer_194,Male,44.0,Kolkata,2023-12-13,3159.54,5.0
+C1314,Customer_315,Male,32.0,DELHI,06-Jan-2023,1857.41,3.0
+C1188,Customer_189,MALE,39.0, Kolkata ,24/07/2023,2332.47,2.0
+C1424,Customer_425,male,18.0,,2022-09-29,1092.15,4.0
+C1311,Customer_312,Female,38.0,Mumbai,2023-02-23,3591.08,4.0
+C1354,Customer_355,F,,Bengaluru,01-May-2024,Rs.3254.21,4.0
+C1214,Customer_215,Female,37.0,Delhi,18-Dec-2023,3713.15,
+C1005,Customer_6,Female,,kolkata,24/04/2023,2994.55,
+C1075,Customer_76,,36.0,chennai,03-May-2023,,2.0
+C1142,Customer_143,Male,22.0,Delhi,2023-07-25,2791.63,2.0
+C1047,Customer_48,FEMALE,32.0,HYDERABAD,2022-01-18,3454.89,4.0
+C1046,Customer_47,Male,36.0,,02-Oct-2022,2325.58,2.0
+C1070,Customer_71,Female,39.0,Bengaluru,02-Apr-2024,Rs.3103.08,2.0
+C1131,Customer_132,Female,44.0,Kolkata,20-Nov-2023,2196.25,
+C1079,Customer_80,F,43.0,Hyderabad,07/05/2024,1959.91,3.0
+C1225,Customer_226,M,32.0,chennai,18-Oct-2023,3928.25,5.0
+C1030,Customer_31,MALE,38.0,,2022-12-29,2142.27,2.0
+C1011,Customer_12,Female,52.0,Bengaluru,2024-05-02,,4.0
+C1390,Customer_391,Female,60.0,Kolkata,27/05/2022,3440.41,
+C1150,Customer_151,Female,999.0,,2022-09-15,2368.28,2.0
+C1229,Customer_230,Male,38.0,DELHI,2022-10-14,1816.99,
+C1494,Customer_495,Male,37.0,Bengaluru,21-Oct-2022,2076.58,3.0
+C1291,Customer_292,M,31.0,Hyderabad,11-Jan-2024,2160.43,2.0
+C1115,Customer_116,Female,37.0,PUNE,23-Jul-2023,3232.74,1.0
+C1025,Customer_26,Female,37.0,Bengaluru,2024-03-27,3891.72,5.0
+C1406,Customer_407,male,18.0,Hyderabad,02/12/2023,2336.97,1.0
+C1195,Customer_196,Male,30.0,HYDERABAD,01/09/2022,3023.73,5.0
+C1224,Customer_225,Female,30.0,Chennai,2023-09-08,2572.59,3.0
+C1457,Customer_458,Female,26.0,mumbai,2024-04-16,2072.15,1.0
+C1459,Customer_460,Male,46.0,Hyderabad,31-Mar-2022,1394.44,
+C1065,Customer_66,MALE,32.0, Bengaluru ,2022-05-05,1574.03,
+C1286,Customer_287,Male,,bengaluru,24-Jan-2022,,5.0
+C1045,Customer_46,Female,38.0,Hyderabad,20-Aug-2023,2790.96,3.0
+C1468,Customer_469,MALE,41.0,Chennai,2022-06-29,2105.28,1.0
+C1334,Customer_335,M,20.0,Mumbai,08/02/2024,,1.0
+C1169,Customer_170,,20.0,Chennai,2023-11-28,2336.74,3.0
+C1296,Customer_297,Female,46.0,Mumbai,09/02/2022,2993.83,4.0
+C1439,Customer_440,M,43.0,Bengaluru,14/02/2024,2608.1,
+C1392,Customer_393,Male,16.0,Mumbai,2023-02-10,3405.64,1.0
+C1069,Customer_70,Male,47.0,,31/08/2023,2991.42,
+C1093,Customer_94,Male,35.0, Chennai ,09-Sep-2023,2734.35,3.0
+C1068,Customer_69,MALE,52.0,Kolkata,2022-09-10,832.48,
+C1021,Customer_22,Male,37.0,Pune,10/10/2023,1919.69,2.0
+C1077,Customer_78,MALE,-5.0,PUNE,24/09/2023,1556.0,5.0
+C1462,Customer_463,,34.0,Kolkata,15-Feb-2022,2828.17,2.0
+C1319,Customer_320,Female,34.0,Delhi,2023-11-08,2034.62,1.0
+C1236,Customer_237,Female,24.0,Delhi,2022-11-28,1085.9,5.0
+C1396,Customer_397,M,24.0,Pune,2024-01-30,Rs.3362.27,5.0
+C1125,Customer_126,Female,28.0,Bengaluru,29/01/2024,2171.73,4.0
+C1228,Customer_229,FEMALE,25.0, Delhi ,2022-10-16,1920.31,1.0
+C1306,Customer_307,M,,Chennai,2022-07-01,3713.09,
+C1042,Customer_43,,40.0,bengaluru,2022-04-29,2518.68,2.0
+C1004,Customer_5,Male,22.0,bengaluru,2023-02-12,2956.43,
+C1339,Customer_340,female,11.0,Mumbai,08/02/2023,2773.21,5.0
+C1064,Customer_65,Male,,MUMBAI,21-Nov-2023,1970.87,1.0
+C1362,Customer_363,M,29.0,Delhi,2022-12-12,Rs.2862.03,4.0
+C1109,Customer_110,Female,39.0,Hyderabad,2022-10-17,2851.19,3.0
+C1255,Customer_256,Male,17.0,Mumbai,2023-03-19,2762.69,
+C1328,Customer_329,Male,37.0,HYDERABAD,2022-02-09,2611.94,5.0
+C1205,Customer_206,male,46.0,Delhi,08-Jun-2022,1502.15,3.0
+C1147,Customer_148,Male,38.0,Hyderabad,2023-06-12,3480.83,4.0
+C1006,Customer_7,Male,53.0,,07/11/2023,3741.5,1.0
+C1287,Customer_288,Female,38.0,Pune,13/05/2022,1485.59,5.0
+C1284,Customer_285,MALE,31.0,Hyderabad,04/11/2022,3549.62,1.0
+C1332,Customer_333,MALE,26.0,delhi,2023-09-22,1992.15,1.0
+C1303,Customer_304,Female,32.0,bengaluru,20/08/2022,3099.38,4.0
+C1259,Customer_260,Female,49.0,chennai,2022-05-10,,3.0
+C1282,Customer_283,female,33.0,Kolkata,2023-11-04,2668.23,1.0
+C1122,Customer_123,F,24.0,chennai,09/05/2024,Rs.2872.94,4.0
+C1078,Customer_79,female,23.0,Mumbai,2023-11-24,Rs.3143.66,3.0
+C1434,Customer_435,MALE,38.0,PUNE,15-Apr-2023,2501.6,2.0
+C1408,Customer_409,female,31.0,pune,2024-01-26,2902.44,5.0
+C1151,Customer_152,M,30.0,DELHI,2022-07-16,1098.32,5.0
+C1361,Customer_362,Female,48.0, Mumbai ,2023-05-11,2802.38,3.0
+C1163,Customer_164,MALE,40.0,Pune,19/12/2023,,2.0
+C1371,Customer_372,Female,21.0,Kolkata,26-Jun-2023,2250.12,3.0
+C1265,Customer_266,F,59.0,Chennai,19-May-2022,3069.58,5.0
+C1410,Customer_411,male,33.0,Hyderabad,2022-03-27,3018.72,4.0
+C1355,Customer_356,Female,30.0,Pune,18/09/2022,1712.0,5.0
+C1373,Customer_374,male,27.0,Chennai,14-Mar-2023,2906.46,3.0
+C1278,Customer_279,Male,51.0,Delhi,2022-03-30,2938.5,5.0
+C1143,Customer_144,Male,19.0,Chennai,18/09/2022,2944.86,4.0
+C1325,Customer_326,MALE,33.0,Kolkata,2022-06-08,3147.3,2.0
+C1329,Customer_330,F,21.0, Mumbai ,2024-01-11,1846.74,2.0
+C1199,Customer_200,Female,33.0,kolkata,2023-08-21,1805.45,4.0
+C1041,Customer_42,FEMALE,44.0,,24/08/2023,2001.12,3.0
+C1249,Customer_250,Male,46.0,Pune,2022-10-17,2591.67,3.0
+C1483,Customer_484,female,,CHENNAI,19-Oct-2022,2033.06,1.0
+C1425,Customer_426,M,19.0,CHENNAI,04/09/2023,3101.44,5.0
+C1231,Customer_232,F,32.0,delhi,2023-02-20,3290.84,4.0
+C1245,Customer_246,male,27.0,HYDERABAD,10-Jan-2024,2187.46,1.0
+C1415,Customer_416,Female,26.0,,2024-04-21,Rs.2357.08,2.0
+C1367,Customer_368,Male,18.0,pune,2022-01-24,2456.05,4.0
+C1345,Customer_346,,23.0,Delhi,2024-05-28,728.65,
+C1263,Customer_264,Female,5.0,Hyderabad,2022-03-28,2758.24,1.0
+C1029,Customer_30,Male,28.0,delhi,06/08/2023,3136.62,4.0
+C1238,Customer_239,male,61.0,Hyderabad,18/11/2023,3400.04,1.0
+C1250,Customer_251,male,39.0,delhi,2022-07-31,2763.95,5.0
+C1162,Customer_163,Male,31.0,Pune,14-Feb-2023,3989.85,4.0
+C1149,Customer_150,male,12.0,Pune,04-Jan-2023,2246.05,2.0
+C1416,Customer_417,,37.0,BENGALURU,04/03/2023,1944.69,3.0
+C1412,Customer_413,Male,24.0,Pune,2024-01-18,2542.77,1.0
+C1094,Customer_95,Female,23.0, Mumbai ,06/05/2023,1228.88,4.0
+C1492,Customer_493,Female,33.0,Pune,2023-12-23,2578.08,3.0
+C1221,Customer_222,male,19.0,Bengaluru,10-Apr-2023,3673.75,1.0
+C1085,Customer_86,Female,19.0,BENGALURU,17-Jul-2023,1311.96,3.0
+C1187,Customer_188,Male,21.0,Hyderabad,2024-06-01,2326.22,5.0
+C1089,Customer_90,FEMALE,50.0,Pune,2024-05-28,2482.2,5.0
+C1460,Customer_461,F,33.0,Delhi,2023-11-09,2074.5,4.0
+C1034,Customer_35,FEMALE,39.0,chennai,22/02/2023,3029.67,3.0
+C1217,Customer_218,Male,38.0,BENGALURU,11-Jun-2024,,2.0
+C1072,Customer_73,Male,39.0, Hyderabad ,2023-10-30,515.43,5.0
+C1305,Customer_306,Male,37.0,Chennai,2023-11-09,1755.79,1.0
+C1220,Customer_221,Male,27.0,Hyderabad,29/01/2022,2183.8,3.0
+C1047,Customer_48,FEMALE,32.0,HYDERABAD,2022-01-18,3454.89,4.0
+C1119,Customer_120,MALE,33.0, Bengaluru ,2022-08-08,1466.49,
+C1110,Customer_111,Male,43.0,Hyderabad,2024-02-10,2078.63,5.0
+C1012,Customer_13,female,25.0,Chennai,06/10/2023,2554.39,4.0
+C1198,Customer_199,MALE,39.0,Chennai,21-Jul-2022,1756.81,
+C1213,Customer_214,Male,36.0,Delhi,2023-09-10,4360.62,
+C1484,Customer_485,Male,50.0,Bengaluru,26/02/2023,2077.26,
+C1234,Customer_235,male,32.0,delhi,2022-07-08,1411.79,1.0
+C1461,Customer_462,M,25.0,Chennai,2022-04-07,1500.75,3.0
+C1385,Customer_386,MALE,31.0,Hyderabad,2022-12-13,,3.0
+C1430,Customer_431,male,38.0,Bengaluru,09-Jan-2023,3938.63,4.0
+C1096,Customer_97,Male,38.0,Mumbai,2023-05-01,3093.62,5.0
+C1347,Customer_348,Female,37.0,Chennai,25-Feb-2024,3451.7,5.0
+C1297,Customer_298,Male,, Chennai ,25-Mar-2022,2944.29,2.0
+C1063,Customer_64,Female,34.0,Pune,2022-09-05,1239.5,3.0
+C1222,Customer_223,Female,14.0,Bengaluru,06/04/2022,2408.63,3.0
+C1095,Customer_96,Male,28.0, Bengaluru ,21-Jan-2022,2400.95,4.0
+C1013,Customer_14,F,33.0,Mumbai,2022-11-26,2170.28,2.0
+C1327,Customer_328,Male,40.0,Kolkata,2022-06-07,2186.37,1.0
+C1017,Customer_18,MALE,34.0,Kolkata,29-Dec-2022,Rs.3273.84,2.0
+C1418,Customer_419,Male,32.0,Kolkata,2022-11-03,3518.31,3.0
+C1246,Customer_247,F,39.0, Chennai ,2024-04-22,3864.68,
+C1428,Customer_429,male,9.0,Kolkata,14/03/2024,1619.89,3.0
+C1374,Customer_375,female,22.0,Mumbai,12-Jul-2023,2656.21,3.0
+C1207,Customer_208,FEMALE,46.0,Kolkata,17-Jan-2023,1968.3,3.0
+C1090,Customer_91,Male,41.0,Hyderabad,13/04/2023,180000,5.0
+C1307,Customer_308,Female,42.0,MUMBAI,30/03/2023,2291.28,3.0
+C1475,Customer_476,female,19.0,Kolkata,19/04/2023,3319.94,3.0
+C1344,Customer_345,Female,55.0,bengaluru,07/05/2024,3323.02,3.0
+C1365,Customer_366,F,43.0, Mumbai ,2023-10-02,3762.21,5.0
+C1382,Customer_383,Female,29.0,,10/11/2022,2925.7,1.0
+C1142,Customer_143,Male,22.0,Delhi,2023-07-25,2791.63,2.0
+C1039,Customer_40,FEMALE,40.0,Mumbai,24-Mar-2022,2200.04,2.0
+C1086,Customer_87,Male,34.0,Delhi,2022-02-27,3452.33,1.0
+C1181,Customer_182,Male,29.0,Kolkata,2023-01-16,3594.33,5.0
+C1378,Customer_379,M,50.0,Delhi,21-Aug-2022,2298.1,4.0
+C1145,Customer_146,Female,39.0,Delhi,2022-08-21,2732.99,3.0
+C1158,Customer_159,Female,28.0,,2022-11-26,3681.91,2.0
+C1454,Customer_455,Female,27.0,chennai,23-Dec-2023,2698.36,2.0
+C1404,Customer_405,M,34.0,Mumbai,2023-11-28,3279.06,
+C1496,Customer_497,Male,43.0,Pune,23/04/2023,2530.02,
+C1387,Customer_388,Female,25.0,pune,2022-09-01,Rs.2961.92,3.0
+C1200,Customer_201,M,38.0,CHENNAI,2023-02-12,1191.63,5.0
+C1292,Customer_293,Female,40.0,Delhi,2023-05-13,3363.1,5.0
+C1348,Customer_349,Male,51.0,Mumbai,14/02/2023,2377.58,3.0
+C1071,Customer_72,Male,52.0,Bengaluru,30/03/2024,2299.12,3.0
+C1420,Customer_421,Female,35.0,,03/03/2023,2191.5,1.0
+C1472,Customer_473,M,35.0, Bengaluru ,2022-04-04,4022.33,3.0
+C1401,Customer_402,female,,Hyderabad,11-Jul-2022,2726.45,3.0
+C1432,Customer_433,Female,22.0,Chennai,05-Apr-2022,1943.03,
+C1434,Customer_435,MALE,38.0,PUNE,15-Apr-2023,2501.6,2.0
+C1168,Customer_169,male,22.0, Delhi ,2023-09-22,2240.81,4.0
+C1351,Customer_352,male,53.0,Bengaluru,18-Jul-2022,2404.51,1.0
+C1427,Customer_428,F,30.0, Mumbai ,2022-07-12,4409.56,
+C1133,Customer_134,,41.0,Pune,18-Nov-2023,1598.41,1.0
+C1060,Customer_61,Female,20.0,Kolkata,04/06/2022,796.64,4.0
+C1456,Customer_457,Male,25.0,Mumbai,30-Jan-2022,3198.45,
+C1026,Customer_27,Male,39.0,pune,25/10/2022,2114.21,5.0
+C1100,Customer_101,Female,38.0,Chennai,16/05/2024,2716.08,3.0
+C1019,Customer_20,Male,33.0,Mumbai,21-May-2023,,5.0
+C1146,Customer_147,Male,40.0,Pune,2023-02-20,Rs.3678.89,2.0
+C1322,Customer_323,Female,27.0,KOLKATA,2023-11-15,1997.3,4.0
+C1264,Customer_265,FEMALE,30.0,HYDERABAD,21-Oct-2022,1579.93,3.0
+C1276,Customer_277,Male,28.0,Hyderabad,2024-02-05,Rs.2605.88,4.0
+C1008,Customer_9,Male,23.0, Mumbai ,05/06/2022,1698.97,1.0
+C1363,Customer_364,Female,29.0,Mumbai,2024-01-16,2756.68,1.0
+C1309,Customer_310,male,39.0,mumbai,07-Nov-2023,2689.56,4.0
+C1283,Customer_284,MALE,49.0,Pune,2024-01-11,1928.1,
+C1066,Customer_67,female,,mumbai,10/09/2022,,3.0
+C1092,Customer_93,Female,25.0,DELHI,2023-02-01,3273.97,5.0
+C1252,Customer_253,MALE,40.0,Chennai,2023-10-06,1852.41,1.0
+C1032,Customer_33,Male,56.0,Mumbai,19-Sep-2023,2407.6,4.0
+C1135,Customer_136,Male,33.0,Delhi,09-Mar-2023,3496.51,
+C1022,Customer_23,Male,29.0,Chennai,15-Jun-2023,Rs.1997.21,5.0
+C1062,Customer_63,M,32.0,Hyderabad,2024-02-24,3176.39,4.0
+C1148,Customer_149,Female,21.0,Kolkata,23-Nov-2022,206.36,1.0
+C1215,Customer_216,Male,46.0,BENGALURU,2023-08-11,2254.75,4.0
+C1450,Customer_451,Female,33.0,delhi,16/04/2024,Rs.3482.74,1.0
+C1463,Customer_464,male,45.0,,2022-04-14,2127.39,1.0
+C1257,Customer_258,M,15.0,Chennai,2024-03-14,2006.97,4.0
+C1052,Customer_53,Male,9.0,Bengaluru,27-May-2022,2700.36,5.0
+C1451,Customer_452,Female,45.0,bengaluru,04/07/2023,1988.4,3.0
+C1173,Customer_174,,32.0, Pune ,18-Dec-2022,2704.73,5.0
+C1035,Customer_36,Male,27.0,kolkata,01/02/2023,3020.2,4.0
+C1178,Customer_179,Female,49.0,hyderabad,01/05/2024,4283.79,4.0
+C1167,Customer_168,Male,15.0, Mumbai ,05-May-2022,3446.02,
+C1226,Customer_227,Female,,HYDERABAD,2022-04-17,2785.86,5.0
+C1120,Customer_121,Male,39.0,mumbai,29-Dec-2022,2782.1,3.0
+C1464,Customer_465,MALE,25.0,CHENNAI,2023-02-18,4399.69,2.0
+C1275,Customer_276,M,42.0,Mumbai,28-Jan-2023,4098.01,3.0
+C1044,Customer_45,MALE,,Kolkata,22-Oct-2023,3796.06,2.0
+C1300,Customer_301,Male,27.0,Kolkata,2023-05-07,-4000,1.0
+C1324,Customer_325,Female,42.0,Hyderabad,2022-10-31,3117.23,4.0
+C1076,Customer_77,M,,Hyderabad,2023-05-07,2221.98,5.0
+C1208,Customer_209,M,39.0,Pune,2023-04-01,2788.47,1.0
+C1368,Customer_369,male,40.0, Hyderabad ,23/04/2023,3406.15,5.0
+C1394,Customer_395,Female,32.0,,2023-07-30,Rs.3772.36,1.0
+C1212,Customer_213,Female,56.0,bengaluru,23/09/2022,2732.03,3.0
+C1267,Customer_268,Male,29.0, Pune ,2023-04-26,2046.96,5.0
+C1311,Customer_312,Female,38.0,Mumbai,2023-02-23,3591.08,4.0
+C1216,Customer_217,Male,27.0,Chennai,2022-01-02,2025.42,5.0
+C1478,Customer_479,Female,25.0,Delhi,2023-02-03,679.41,3.0
+C1009,Customer_10,M,31.0,Kolkata,30-Sep-2022,Rs.3846.87,1.0
+C1444,Customer_445,Female,30.0,Kolkata,08/08/2022,2791.62,1.0
+C1465,Customer_466,Female,26.0,MUMBAI,12/07/2023,Rs.1109.83,1.0
+C1285,Customer_286,Female,50.0, Pune ,2022-06-01,2247.86,3.0
+C1295,Customer_296,Female,30.0,delhi,08-Jan-2024,792.25,2.0
+C1104,Customer_105,Female,14.0,Delhi,2022-06-08,3026.31,3.0
+C1312,Customer_313,male,,Hyderabad,06-Oct-2022,Rs.2310.67,4.0
+C1477,Customer_478,M,31.0,chennai,16/06/2024,2035.23,3.0
+C1277,Customer_278,Female,44.0,Delhi,29/11/2023,2554.33,1.0
+C1091,Customer_92,Female,,,26-Dec-2022,,3.0
+C1182,Customer_183,Male,20.0,Chennai,27-Dec-2022,1818.27,2.0
+C1315,Customer_316,Female,27.0,Bengaluru,2022-07-17,2940.95,5.0
+C1340,Customer_341,Female,23.0,Mumbai,2024-04-06,2489.65,3.0
+C1172,Customer_173,Female,,Bengaluru,14/04/2022,3055.74,1.0
+C1232,Customer_233,Male,37.0,kolkata,10/06/2022,2532.21,5.0
+C1346,Customer_347,Female,27.0,,10/05/2024,2776.58,2.0
+C1036,Customer_37,Female,24.0,hyderabad,21/08/2022,2974.84,4.0
+C1156,Customer_157,M,37.0,Delhi,2023-05-29,1767.34,3.0
+C1002,Customer_3,Female,20.0,MUMBAI,07-Sep-2022,1865.98,3.0
+C1242,Customer_243,,,KOLKATA,2023-09-06,2369.76,5.0
+C1308,Customer_309,Male,42.0,hyderabad,30/04/2023,3171.94,3.0
+C1289,Customer_290,Male,31.0,Pune,14-Feb-2024,2312.7,3.0
+C1445,Customer_446,FEMALE,,mumbai,19-Feb-2022,1919.19,5.0
+C1048,Customer_49,Female,,,2024-03-09,Rs.763.51,3.0
+C1414,Customer_415,MALE,38.0, Chennai ,27/01/2024,Rs.3435.63,4.0
+C1421,Customer_422,Female,26.0,KOLKATA,12-Jun-2023,2310.84,2.0
+C1141,Customer_142,Male,19.0,Kolkata,2023-08-04,2480.56,2.0
+C1223,Customer_224,Male,,Pune,2022-03-27,4339.67,1.0
+C1352,Customer_353,Male,18.0,,02-Mar-2023,1203.27,5.0
+C1183,Customer_184,Female,26.0,kolkata,12-Jul-2023,4283.42,2.0
+C1331,Customer_332,Male,38.0,Pune,2022-12-25,1747.82,3.0
+C1488,Customer_489,Female,24.0,Chennai,04-Apr-2024,Rs.1381.85,2.0
+C1467,Customer_468,FEMALE,33.0,Bengaluru,2022-04-20,1597.64,
+C1160,Customer_161,F,37.0,Bengaluru,05/02/2022,,5.0
+C1336,Customer_337,Female,47.0,Kolkata,2024-06-07,1230.32,1.0
+C1400,Customer_401,Female,42.0,pune,09-Jan-2022,,4.0
+C1219,Customer_220,Female,38.0,DELHI,18-Jun-2024,2415.82,2.0
+C1099,Customer_100,Male,12.0,,27-Feb-2024,,1.0
+C1380,Customer_381,male,35.0, Kolkata ,2022-04-04,2562.88,4.0
+C1235,Customer_236,FEMALE,46.0, Mumbai ,2022-02-16,1358.29,1.0
+C1458,Customer_459,F,33.0,Pune,2023-09-22,1241.98,2.0
+C1492,Customer_493,Female,33.0,Pune,2023-12-23,2578.08,3.0
+C1117,Customer_118,M,26.0, Mumbai ,28-Oct-2022,2297.69,2.0
+C1341,Customer_342,Male,32.0,Kolkata,20/12/2022,1337.12,2.0
+C1001,Customer_2,Female,17.0, Chennai ,2023-11-06,2761.61,
+C1113,Customer_114,M,46.0,Mumbai,17/03/2023,2761.47,3.0
+C1310,Customer_311,FEMALE,41.0,chennai,05-Oct-2023,2416.03,2.0
+C1174,Customer_175,Female,37.0,bengaluru,10/02/2023,3021.4,1.0
+C1253,Customer_254,male,32.0,Mumbai,23/12/2023,3202.45,5.0
+C1485,Customer_486,Male,38.0, Pune ,03-May-2024,2985.03,4.0
+C1455,Customer_456,Female,12.0,Pune,10/03/2024,2386.88,4.0
+C1440,Customer_441,F,41.0,Hyderabad,2022-06-12,2860.02,1.0
+C1184,Customer_185,MALE,31.0, Pune ,29-Feb-2024,3296.39,2.0
+C1165,Customer_166,female,34.0,Pune,2024-01-26,2960.44,2.0
+C1447,Customer_448,Female,30.0, Pune ,18/11/2022,1299.46,3.0
+C1372,Customer_373,Male,39.0,delhi,01-Dec-2022,3586.5,4.0
+C1274,Customer_275,MALE,38.0, Mumbai ,2022-03-20,Rs.2465.49,2.0
+C1192,Customer_193,FEMALE,,Pune,14-Jun-2023,,2.0
+C1000,Customer_1,M,34.0, Hyderabad ,03/11/2023,Rs.2569.2,5.0
+C1054,Customer_55,Male,37.0,Bengaluru,2024-04-25,2481.41,2.0
+C1375,Customer_376,M,42.0, Chennai ,23/08/2022,2325.85,1.0
+C1028,Customer_29,Female,35.0,Hyderabad,20-Jun-2022,2577.93,5.0
+C1206,Customer_207,Female,32.0,Kolkata,21-May-2022,3396.67,1.0
+C1383,Customer_384,MALE,40.0,Hyderabad,2023-05-21,4831.4,5.0
+C1405,Customer_406,F,41.0,Pune,05/08/2023,2506.63,4.0
+C1049,Customer_50,Female,,delhi,21-Oct-2022,,4.0
+C1350,Customer_351,FEMALE,37.0,Pune,2023-07-10,,3.0
+C1020,Customer_21,Female,32.0, Mumbai ,15-May-2022,250000,4.0
+C1293,Customer_294,MALE,19.0, Hyderabad ,01-May-2023,3458.82,3.0
+C1176,Customer_177,FEMALE,48.0,Delhi,2022-09-15,2910.56,2.0
+C1335,Customer_336,,48.0,Pune,04-May-2022,Rs.3083.77,
+C1379,Customer_380,Male,31.0,chennai,14-Nov-2023,2465.94,1.0
+C1033,Customer_34,Female,51.0,Delhi,03-Jan-2023,1831.15,2.0
+C1171,Customer_172,Male,28.0,Kolkata,2022-04-15,Rs.2035.48,5.0
+C1289,Customer_290,Male,31.0,Pune,14-Feb-2024,2312.7,3.0
+C1007,Customer_8,Female,64.0,Hyderabad,17/08/2023,3521.58,3.0
+C1318,Customer_319,F,26.0,Kolkata,07-Aug-2023,1920.53,1.0
+C1031,Customer_32,,34.0,Kolkata,05-Nov-2022,2460.35,2.0
+C1152,Customer_153,Female,40.0,mumbai,2023-08-15,2575.35,5.0
+C1106,Customer_107,FEMALE,41.0, Pune ,02-Feb-2024,2328.96,2.0
+C1413,Customer_414,M,41.0,Delhi,05/03/2023,2404.66,5.0
+C1316,Customer_317,F,25.0,Chennai,2023-07-17,2816.41,2.0
+C1258,Customer_259,Male,20.0,Hyderabad,29/08/2022,2481.85,2.0
+C1474,Customer_475,Female,23.0,DELHI,2023-09-15,2707.85,2.0
+C1337,Customer_338,MALE,32.0,Hyderabad,12/08/2023,2520.1,5.0
+C1479,Customer_480,Male,34.0,BENGALURU,2022-02-09,3012.79,3.0
+C1398,Customer_399,MALE,40.0,Mumbai,23-Nov-2022,1835.38,2.0
+C1423,Customer_424,female,34.0, Kolkata ,2022-06-25,2810.78,4.0
+C1480,Customer_481,MALE,46.0,Bengaluru,08/07/2022,2409.47,2.0
+C1422,Customer_423,female,32.0, Kolkata ,2023-02-22,1246.26,1.0
+C1119,Customer_120,MALE,33.0, Bengaluru ,2022-08-08,1466.49,
+C1256,Customer_257,Female,32.0,chennai,19/07/2022,2642.99,3.0
+C1249,Customer_250,Male,46.0,Pune,2022-10-17,2591.67,3.0
